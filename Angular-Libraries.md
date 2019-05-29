@@ -9,7 +9,7 @@
 
 ### Using Libraries within other Libraries
 2 steps: 
-1. add Paths to tsconfig.lib.json ([see stackoverflow](https://stackoverflow.com/questions/48616267/ng-packagr-gives-no-name-was-provided-for-external-module)):
+1. Add relative paths to tsconfig.lib.json ([see stackoverflow](https://stackoverflow.com/questions/48616267/ng-packagr-gives-no-name-was-provided-for-external-module)):
 ```
 {
   "extends": "../../tsconfig.json",
@@ -28,7 +28,7 @@
   }
 }
 ```
-2. umdModuleIds to ng-package.json ([see ng-packagr docs](https://github.com/ng-packagr/ng-packagr/blob/master/docs/dependencies.md#resolving-umd-module-identifiers)):
+2. Add umdModuleIds to ng-package.json ([see ng-packagr docs](https://github.com/ng-packagr/ng-packagr/blob/master/docs/dependencies.md#resolving-umd-module-identifiers)):
 ```
 {
   "$schema": "../../node_modules/ng-packagr/ng-package.schema.json",
