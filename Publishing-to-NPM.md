@@ -1,6 +1,3 @@
-Welcome to the ngx-resizable wiki!
-
-Contributions are welcome, so here are some notes on how the code is structured:
 ## Versioning
 For greater clarity, major versions `>1.7.1` correspond to the Angular version used i.e. `1.7.2 ==> 7.0.0`
 
@@ -21,12 +18,4 @@ email: your@login`
 cd projects/ngx-resizable/
 npm publish --access public
 ```
-
-
-## Publishing demo to GitHub Pages
-1. Build ngx-resizable-demo to /docs
-```
-ng build --prod --base-href https://3dgenomes.github.io/ngx-resizable/ --output-path docs
-```
-
 
