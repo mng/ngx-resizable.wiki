@@ -7,8 +7,9 @@
 ### Build library
 `ng build ngx-resizable`
 
-### N.B. Using Libraries within other Libraries:
-####add Paths to tsconfig.lib.json:
+### Using Libraries within other Libraries
+2 steps: 
+1. add Paths to tsconfig.lib.json:
 `https://stackoverflow.com/questions/48616267/ng-packagr-gives-no-name-was-provided-for-external-module`
 ```
 {
@@ -28,7 +29,7 @@
   }
 }
 ```
-#### ALSO: umdModuleIds to ng-package.json:
+2. umdModuleIds to ng-package.json:
 `https://github.com/ng-packagr/ng-packagr/blob/master/docs/dependencies.md#resolving-umd-module-identifiers`
 ```
 {
